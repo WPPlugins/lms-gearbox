@@ -1,0 +1,2361 @@
+# Copyright (C) 2026 LMS Gearbox
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: LMS Gearbox Core 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lms-gearbox\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-16T16:25:04+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: lms-gearbox\n"
+
+#. Plugin Name of the plugin
+#: lms-gearbox.php
+#: admin/welcome-page.php:348
+#: lms-gearbox.php:74
+msgid "LMS Gearbox Core"
+msgstr ""
+
+#. Description of the plugin
+#: lms-gearbox.php
+msgid "Free LearnDash admin toolkit: bulk-edit course settings, an activity log, a course structure viewer, orphan counts and course-level curriculum search."
+msgstr ""
+
+#. Author of the plugin
+#: lms-gearbox.php
+#: admin/activity-log/activity-log-page.php:20
+#: admin/addons-page.php:30
+#: admin/class-admin.php:143
+#: admin/class-admin.php:144
+#: admin/course-settings/course-settings-page.php:24
+#: admin/free/curriculum-search-page.php:26
+#: admin/free/orphan-counts-page.php:26
+#: admin/free/structure-viewer-page.php:26
+#: admin/settings/settings-page.php:31
+#: admin/welcome-page.php:45
+#: includes/freemius.php:190
+msgid "LMS Gearbox"
+msgstr ""
+
+#. Author URI of the plugin
+#: lms-gearbox.php
+msgid "https://lmsgearbox.com"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:29
+#: admin/settings/settings-page.php:71
+#: admin/welcome-page.php:109
+#: admin/welcome-page.php:353
+#: includes/activity-log.php:132
+msgid "Activity Log"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:29
+msgid "Your Activity Log"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:31
+msgid "Filter by action"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:32
+msgid "All Actions"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:40
+msgid "Filter by user"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:41
+msgid "All Users"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:50
+msgid "From date"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:50
+msgid "From"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:51
+msgid "To date"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:51
+msgid "To"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:62
+msgid "Clear All"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:67
+msgid "Activity log"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:68
+#: includes/activity-log.php:157
+msgid "Loading logs…"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:71
+msgid "Previous"
+msgstr ""
+
+#: admin/activity-log/activity-log-page.php:73
+msgid "Next"
+msgstr ""
+
+#: admin/addons-page.php:20
+msgid "Active on this site"
+msgstr ""
+
+#: admin/addons-page.php:21
+#: admin/welcome-page.php:200
+msgid "Active, not running"
+msgstr ""
+
+#: admin/addons-page.php:22
+#: admin/welcome-page.php:201
+msgid "Installed, inactive"
+msgstr ""
+
+#: admin/addons-page.php:23
+#: admin/welcome-page.php:202
+msgid "Not installed"
+msgstr ""
+
+#: admin/addons-page.php:37
+msgid "Included in LMS Gearbox (free)"
+msgstr ""
+
+#: admin/addons-page.php:41
+msgid "Bulk Settings for Courses: apply course settings to many courses at once."
+msgstr ""
+
+#: admin/addons-page.php:42
+msgid "Structure Viewer, Orphan counts and Curriculum Search."
+msgstr ""
+
+#: admin/addons-page.php:43
+msgid "Activity Log: who changed which LearnDash item, when, and what changed."
+msgstr ""
+
+#: admin/addons-page.php:50
+msgid "Optional add-ons"
+msgstr ""
+
+#: admin/addons-page.php:53
+msgid "Each add-on is a separate plugin, sold on lmsgearbox.com. Once installed and activated, it adds its own tools and settings."
+msgstr ""
+
+#. translators: %s: add-on name
+#: admin/addons-page.php:70
+#, php-format
+msgid "Learn about %s"
+msgstr ""
+
+#: admin/addons-page.php:71
+#: admin/course-settings/course-settings-page.php:50
+#: admin/free/curriculum-search-page.php:55
+#: admin/free/orphan-counts-page.php:48
+#: admin/free/structure-viewer-page.php:48
+#: admin/welcome-page.php:35
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: admin/class-admin.php:113
+#: admin/class-admin.php:156
+#: admin/partials/tab-navigation.php:71
+#: admin/welcome-page.php:48
+msgid "Dashboard"
+msgstr ""
+
+#: admin/class-admin.php:118
+#: admin/class-admin.php:293
+#: admin/partials/tab-navigation.php:122
+#: admin/welcome-page.php:356
+msgid "Settings"
+msgstr ""
+
+#: admin/class-admin.php:155
+msgid "LMS Gearbox Dashboard"
+msgstr ""
+
+#. translators: %s: page title
+#: admin/class-admin.php:219
+#: admin/class-admin.php:244
+#: admin/class-admin.php:281
+#: admin/class-admin.php:412
+#, php-format
+msgid "LMS Gearbox — %s"
+msgstr ""
+
+#: admin/class-admin.php:258
+msgid "LMS Gearbox — Add-ons"
+msgstr ""
+
+#: admin/class-admin.php:259
+msgid "Add-ons"
+msgstr ""
+
+#: admin/class-admin.php:292
+msgid "LMS Gearbox — Settings"
+msgstr ""
+
+#: admin/class-admin.php:413
+#: admin/partials/tab-navigation.php:193
+#: includes/course-engine.php:682
+msgid "Bulk Settings"
+msgstr ""
+
+#: admin/class-admin.php:480
+#: admin/welcome-page.php:25
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: admin/class-admin.php:569
+msgid "Are you sure you want to apply these settings to the selected items?"
+msgstr ""
+
+#: admin/class-admin.php:570
+msgid "Processing…"
+msgstr ""
+
+#: admin/class-admin.php:571
+msgid "Settings applied successfully!"
+msgstr ""
+
+#: admin/class-admin.php:572
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: admin/class-admin.php:573
+msgid "Please select at least one course."
+msgstr ""
+
+#: admin/class-admin.php:574
+msgid "Please enable at least one setting to apply."
+msgstr ""
+
+#: admin/class-admin.php:575
+msgid "Queued — starting background processing. Safe to leave this page."
+msgstr ""
+
+#. translators: 1: items done 2: total items
+#: admin/class-admin.php:577
+#, php-format
+msgid "Processing: %1$d of %2$d completed…"
+msgstr ""
+
+#. translators: %d: number of items
+#: admin/class-admin.php:579
+#, php-format
+msgid "All %d items processed successfully!"
+msgstr ""
+
+#: admin/class-admin.php:581
+msgid "1 item processed successfully!"
+msgstr ""
+
+#. translators: 1: items updated 2: total items 3: items failed
+#: admin/class-admin.php:583
+#, php-format
+msgid "%1$d of %2$d items updated; %3$d failed."
+msgstr ""
+
+#. translators: 1: items processed 2: total items
+#: admin/class-admin.php:585
+#, php-format
+msgid "Not finished yet: %1$d of %2$d items processed. The rest continue in the background when your site runs its scheduled tasks (WP-Cron / Action Scheduler). Use “Check status” before applying these settings again."
+msgstr ""
+
+#. translators: 1: items processed 2: total items
+#: admin/class-admin.php:587
+#, php-format
+msgid "Not finished: %1$d of %2$d processed so far"
+msgstr ""
+
+#: admin/class-admin.php:588
+msgid "The latest status could not be confirmed (the connection or login session may have dropped). Some items may already be updated. Use “Check status” before applying these settings again."
+msgstr ""
+
+#. translators: 1: items processed 2: total items
+#: admin/class-admin.php:590
+#, php-format
+msgid "Status not confirmed — last confirmed: %1$d of %2$d processed"
+msgstr ""
+
+#. translators: %d: number of items
+#: admin/class-admin.php:592
+#, php-format
+msgid "None of the %d items were updated."
+msgstr ""
+
+#: admin/class-admin.php:593
+msgid "The item was not updated."
+msgstr ""
+
+#: admin/class-admin.php:594
+msgid "The site did not confirm whether this update started — its response was lost. Some items may already be changing. Check “Recent background updates” below before applying again."
+msgstr ""
+
+#: admin/class-admin.php:595
+msgid "Check status"
+msgstr ""
+
+#: admin/class-admin.php:596
+msgid "Checking…"
+msgstr ""
+
+#: admin/class-admin.php:597
+msgid "Could not reach the site to check. Try “Check status” again in a moment."
+msgstr ""
+
+#: admin/class-admin.php:598
+msgid "Recent background updates"
+msgstr ""
+
+#: admin/class-admin.php:599
+msgid "No recent bulk updates."
+msgstr ""
+
+#: admin/class-admin.php:600
+msgid "Could not load recent updates."
+msgstr ""
+
+#: admin/class-admin.php:602
+msgid "Updated (History record incomplete)"
+msgstr ""
+
+#: admin/class-admin.php:603
+msgid "Show details"
+msgstr ""
+
+#: admin/class-admin.php:604
+msgid "Show items not updated"
+msgstr ""
+
+#. translators: 1: failed items listed 2: failed items in total
+#: admin/class-admin.php:606
+#, php-format
+msgid "(first %1$d of %2$d)"
+msgstr ""
+
+#. translators: 1: failed items listed 2: failed items in total
+#: admin/class-admin.php:608
+#, php-format
+msgid "Showing %1$d of the %2$d items not updated."
+msgstr ""
+
+#: admin/class-admin.php:610
+msgid "The preview could not be loaded. Nothing was changed. Close this dialog and try again."
+msgstr ""
+
+#. translators: %d: number of courses
+#: admin/class-admin.php:612
+#, php-format
+msgid "%d course chosen on another editor is pre-selected here. Review it before applying."
+msgstr ""
+
+#. translators: %d: number of courses
+#: admin/class-admin.php:614
+#, php-format
+msgid "%d courses chosen on another editor are pre-selected here. Review them before applying."
+msgstr ""
+
+#: admin/class-admin.php:615
+msgid "Clear selection"
+msgstr ""
+
+#: admin/class-admin.php:616
+msgid "Unapplied changes"
+msgstr ""
+
+#: admin/class-admin.php:617
+msgid "You have chosen settings on this editor that have not been applied. Leave without applying them? Switching editors never saves or applies anything."
+msgstr ""
+
+#: admin/class-admin.php:618
+msgid "Leave without applying"
+msgstr ""
+
+#: admin/class-admin.php:619
+msgid "Stay on this editor"
+msgstr ""
+
+#: admin/class-admin.php:620
+#: admin/settings/settings-ajax.php:153
+msgid "Settings saved."
+msgstr ""
+
+#: admin/class-admin.php:621
+msgid "Add-on enabled."
+msgstr ""
+
+#: admin/class-admin.php:622
+msgid "Add-on disabled."
+msgstr ""
+
+#: admin/class-admin.php:623
+msgid "Scanning for orphans…"
+msgstr ""
+
+#: admin/class-admin.php:624
+msgid "Deleting…"
+msgstr ""
+
+#: admin/class-admin.php:625
+msgid "Deleted successfully."
+msgstr ""
+
+#: admin/class-admin.php:626
+msgid "Searching…"
+msgstr ""
+
+#: admin/class-admin.php:627
+msgid "Are you sure you want to permanently delete these orphan posts? This cannot be undone."
+msgstr ""
+
+#: admin/course-settings/course-settings-ajax.php:27
+#: admin/settings/settings-ajax.php:31
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: admin/course-settings/course-settings-ajax.php:46
+#: admin/course-settings/preview-ajax.php:451
+msgid "No courses selected."
+msgstr ""
+
+#: admin/course-settings/course-settings-ajax.php:56
+#: admin/course-settings/preview-ajax.php:43
+msgid "No settings selected to apply."
+msgstr ""
+
+#: admin/course-settings/course-settings-ajax.php:83
+msgid "No valid settings to apply."
+msgstr ""
+
+#. translators: %s: Curriculum Controls add-on name
+#: admin/course-settings/course-settings-page.php:46
+#, php-format
+msgid "The optional add-on %s adds bulk editing of Lessons, Topics and Quizzes, and more course settings (Progression, Access Expiration, Seats Limit, Prerequisites, Points-based Access)."
+msgstr ""
+
+#: admin/course-settings/course-settings-page.php:50
+#: admin/free/curriculum-search-page.php:55
+#: admin/free/orphan-counts-page.php:48
+#: admin/free/structure-viewer-page.php:48
+#: admin/welcome-page.php:243
+msgid "Learn more"
+msgstr ""
+
+#: admin/course-settings/course-settings-page.php:73
+msgid "Course Settings"
+msgstr ""
+
+#: admin/course-settings/course-settings-page.php:74
+msgid "Check the box on the left to include a setting. Only enabled settings will be applied."
+msgstr ""
+
+#: admin/course-settings/course-settings-page.php:88
+msgid "Apply Settings"
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:39
+#: admin/course-settings/progress-ajax.php:37
+#: admin/course-settings/progress-ajax.php:172
+#: admin/free/free-tools-ajax.php:32
+#: admin/free/free-tools-ajax.php:54
+#: admin/free/free-tools-ajax.php:239
+#: admin/free/free-tools-ajax.php:287
+#: includes/activity-log.php:176
+#: includes/activity-log.php:266
+msgid "Unauthorized."
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:54
+#: admin/course-settings/preview-ajax.php:466
+msgid "Invalid post type."
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:60
+msgid "This editor is not available on this site."
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:111
+#: includes/helpers.php:2490
+msgid "You are not allowed to edit any of the selected items."
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:112
+#: includes/helpers.php:2491
+msgid "No matching items were found."
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:191
+msgid "it is in the Trash (restore it first)"
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:202
+msgid "its LearnDash quiz engine record is missing (re-save the quiz in LearnDash)"
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:204
+msgid "it has no LearnDash quiz engine record yet (open it in LearnDash and click Update once)"
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:209
+msgid "Show Back Button and Feedback Timing apply only in Single display mode, and this quiz uses Multiple"
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:309
+msgid "Immediately"
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:310
+msgid "Enrollment-based"
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:311
+msgid "Specific date"
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:315
+msgid "Release Schedule"
+msgstr ""
+
+#: admin/course-settings/preview-ajax.php:331
+msgid "Billing Interval"
+msgstr ""
+
+#: admin/course-settings/progress-ajax.php:65
+msgid "Status unavailable"
+msgstr ""
+
+#: admin/course-settings/progress-ajax.php:65
+msgid "Status unavailable — this record is no longer stored."
+msgstr ""
+
+#: admin/course-settings/progress-ajax.php:72
+msgid "Queued"
+msgstr ""
+
+#. translators: %d: number of items
+#: admin/course-settings/progress-ajax.php:74
+#, php-format
+msgid "Not finished: queued, not started yet (%d item waiting)."
+msgid_plural "Not finished: queued, not started yet (%d items waiting)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/course-settings/progress-ajax.php:79
+msgid "Running"
+msgstr ""
+
+#. translators: 1: items processed 2: total items 3: items still waiting
+#: admin/course-settings/progress-ajax.php:81
+#, php-format
+msgid "Not finished: %1$d of %2$d processed so far (%3$d waiting)."
+msgstr ""
+
+#. translators: %d: number of items
+#: admin/course-settings/progress-ajax.php:87
+#: includes/class-audit-trail.php:127
+#, php-format
+msgid "%d updated item has an incomplete History record."
+msgid_plural "%d updated items have an incomplete History record."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items
+#: admin/course-settings/progress-ajax.php:91
+msgid "Completed"
+msgstr ""
+
+#. translators: %d: number of items
+#: admin/course-settings/progress-ajax.php:91
+#, php-format
+msgid "Finished: %d item updated."
+msgid_plural "Finished: all %d items updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items
+#: admin/course-settings/progress-ajax.php:98
+#: admin/course-settings/progress-ajax.php:111
+#, php-format
+msgid "%d failed"
+msgid_plural "%d failed"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items
+#: admin/course-settings/progress-ajax.php:102
+#, php-format
+msgid "%d could not be queued"
+msgid_plural "%d could not be queued"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items
+#: admin/course-settings/progress-ajax.php:106
+#, php-format
+msgid "%d canceled"
+msgid_plural "%d canceled"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/course-settings/progress-ajax.php:118
+msgid "Canceled"
+msgstr ""
+
+#. translators: 1: items updated 2: total items 3: items canceled
+#: admin/course-settings/progress-ajax.php:120
+#, php-format
+msgid "Canceled before it finished: %1$d of %2$d updated, %3$d not updated."
+msgstr ""
+
+#: admin/course-settings/progress-ajax.php:126
+msgid "Completed with problems"
+msgstr ""
+
+#. translators: 1: items updated 2: total items 3: what was not updated, e.g. "1 failed, 1 canceled"
+#: admin/course-settings/progress-ajax.php:128
+#, php-format
+msgid "Finished with problems: %1$d of %2$d updated; %3$s."
+msgstr ""
+
+#: admin/course-settings/progress-ajax.php:133
+#: admin/welcome-page.php:271
+#: admin/welcome-page.php:281
+#: admin/welcome-page.php:304
+msgid "Failed"
+msgstr ""
+
+#. translators: %s: what was not updated, e.g. "1 failed"
+#: admin/course-settings/progress-ajax.php:137
+#, php-format
+msgid "Failed: the item was not updated (%s)."
+msgstr ""
+
+#. translators: 1: total items 2: what was not updated, e.g. "2 failed"
+#: admin/course-settings/progress-ajax.php:139
+#, php-format
+msgid "Failed: none of the %1$d item was updated (%2$s)."
+msgid_plural "Failed: none of the %1$d items were updated (%2$s)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/course-settings/progress-ajax.php:159
+#: admin/dashboard-data.php:195
+#: admin/partials/tab-navigation.php:170
+msgid "Courses"
+msgstr ""
+
+#: admin/course-settings/progress-ajax.php:160
+#: admin/dashboard-data.php:196
+#: admin/free/orphan-counts-page.php:68
+#: admin/free/orphan-counts-page.php:107
+#: admin/partials/tab-navigation.php:171
+msgid "Lessons"
+msgstr ""
+
+#: admin/course-settings/progress-ajax.php:161
+#: admin/dashboard-data.php:197
+#: admin/free/orphan-counts-page.php:69
+#: admin/free/orphan-counts-page.php:108
+#: admin/partials/tab-navigation.php:172
+msgid "Topics"
+msgstr ""
+
+#: admin/course-settings/progress-ajax.php:162
+#: admin/dashboard-data.php:198
+#: admin/free/orphan-counts-page.php:70
+#: admin/free/orphan-counts-page.php:109
+#: admin/partials/tab-navigation.php:173
+msgid "Quizzes"
+msgstr ""
+
+#: admin/dashboard-data.php:34
+msgid "Lessons, Topics and Quizzes editors, extra Courses settings, templates and notifications."
+msgstr ""
+
+#: admin/dashboard-data.php:39
+msgid "Open editors"
+msgstr ""
+
+#: admin/dashboard-data.php:43
+msgid "Full course-structure audit, Orphan Detector and Curriculum Search."
+msgstr ""
+
+#: admin/dashboard-data.php:48
+#: admin/welcome-page.php:165
+#: includes/course-engine.php:456
+msgid "Open"
+msgstr ""
+
+#: admin/dashboard-data.php:52
+msgid "Batch History with review and restore, plus CSV export and client details for the Activity Log."
+msgstr ""
+
+#: admin/dashboard-data.php:57
+#: admin/welcome-page.php:255
+msgid "Open History"
+msgstr ""
+
+#: admin/dashboard-data.php:129
+msgid "Its files did not load. Reinstall it from your account."
+msgstr ""
+
+#. translators: %s: required LMS Gearbox Core version
+#: admin/dashboard-data.php:132
+#, php-format
+msgid "Needs LMS Gearbox Core %s or newer."
+msgstr ""
+
+#: admin/dashboard-data.php:134
+msgid "It did not start. See the notice it shows on this screen."
+msgstr ""
+
+#: admin/free/curriculum-search-page.php:34
+#: admin/welcome-page.php:216
+#: includes/free-tools.php:34
+msgid "Curriculum Search"
+msgstr ""
+
+#. translators: %s: add-on name, "LMS Gearbox – Curriculum Inspector"
+#: admin/free/curriculum-search-page.php:40
+#, php-format
+msgid "Search across your courses by title and content. The free version searches courses; %s searches every lesson, topic, quiz and question."
+msgstr ""
+
+#. translators: %s: add-on name, "LMS Gearbox – Curriculum Inspector"
+#: admin/free/curriculum-search-page.php:52
+#, php-format
+msgid "Deep search across all curriculum types, regex matching and find & replace are part of %s."
+msgstr ""
+
+#: admin/free/curriculum-search-page.php:60
+#: admin/partials/course-checklist.php:33
+msgid "Search courses…"
+msgstr ""
+
+#: admin/free/curriculum-search-page.php:60
+#: admin/partials/course-checklist.php:35
+msgid "Search courses"
+msgstr ""
+
+#: admin/free/curriculum-search-page.php:63
+#: includes/uninstall-cleanup.php:303
+msgid "Search"
+msgstr ""
+
+#: admin/free/curriculum-search-page.php:72
+#: admin/free/orphan-counts-page.php:87
+msgid "Previous page"
+msgstr ""
+
+#: admin/free/curriculum-search-page.php:74
+#: admin/free/orphan-counts-page.php:89
+msgid "Next page"
+msgstr ""
+
+#: admin/free/curriculum-search-page.php:89
+#: admin/free/free-tools-ajax.php:292
+msgid "Enter a search term."
+msgstr ""
+
+#: admin/free/curriculum-search-page.php:90
+msgid "Course"
+msgstr ""
+
+#. translators: %s: search term
+#: admin/free/curriculum-search-page.php:92
+#, php-format
+msgid "No matching courses for “%s”."
+msgstr ""
+
+#. translators: 1: first result number, 2: last result number, 3: total number of matching courses
+#: admin/free/curriculum-search-page.php:94
+#, php-format
+msgid "Showing %1$s–%2$s of %3$s matching courses"
+msgstr ""
+
+#: admin/free/curriculum-search-page.php:95
+#: admin/free/orphan-counts-page.php:123
+msgid "Error."
+msgstr ""
+
+#: admin/free/curriculum-search-page.php:96
+#: admin/free/orphan-counts-page.php:124
+msgid "Request failed."
+msgstr ""
+
+#: admin/free/free-tools-ajax.php:60
+msgid "Unknown content type."
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:34
+#: admin/welcome-page.php:216
+#: includes/free-tools.php:33
+msgid "Orphan Detector"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:36
+msgid "Find lessons, topics, quizzes and questions that no longer belong to a live course. The scan lists each item with a link to edit it; it changes nothing."
+msgstr ""
+
+#. translators: %s: add-on name, "LMS Gearbox – Curriculum Inspector"
+#: admin/free/orphan-counts-page.php:45
+#, php-format
+msgid "%s adds moving items to Trash (with restore) and an empty-quiz review."
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:55
+msgid "Scan for Orphans"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:65
+msgid "Show"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:67
+msgid "All types"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:71
+#: admin/free/orphan-counts-page.php:110
+msgid "Questions"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:77
+#: includes/course-engine.php:586
+msgid "Title"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:78
+#: admin/free/orphan-counts-page.php:112
+#: admin/welcome-page.php:268
+#: admin/welcome-page.php:301
+msgid "Type"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:79
+msgid "Status"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:80
+msgid "Last modified"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:81
+msgid "Actions"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:113
+msgid "Orphans"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:114
+msgid "Total"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:115
+msgid "Orphaned content can confuse reporting and clutter your library."
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:116
+msgid "No orphans found. Nice and tidy!"
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:117
+msgid "No orphans of this type."
+msgstr ""
+
+#: admin/free/orphan-counts-page.php:118
+msgid "Edit"
+msgstr ""
+
+#. translators: %s: item title
+#: admin/free/orphan-counts-page.php:120
+#, php-format
+msgid "Edit “%s”"
+msgstr ""
+
+#. translators: 1: first item number, 2: last item number, 3: total number of items
+#: admin/free/orphan-counts-page.php:122
+#, php-format
+msgid "Showing %1$s–%2$s of %3$s"
+msgstr ""
+
+#: admin/free/structure-viewer-page.php:34
+#: includes/free-tools.php:32
+msgid "Structure Viewer"
+msgstr ""
+
+#: admin/free/structure-viewer-page.php:36
+msgid "A read-only, course-level overview with audit flags. See every course at a glance and spot the ones that need attention."
+msgstr ""
+
+#. translators: %s: add-on name, "LMS Gearbox – Curriculum Inspector"
+#: admin/free/structure-viewer-page.php:45
+#, php-format
+msgid "Full lesson/topic/quiz expansion, audit flags, exports and duplicate detection are part of %s."
+msgstr ""
+
+#: admin/free/structure-viewer-page.php:55
+msgid "Load Course Structure"
+msgstr ""
+
+#: admin/partials/course-checklist.php:24
+msgid "Select Courses"
+msgstr ""
+
+#: admin/partials/course-checklist.php:63
+msgid "Filter courses by category"
+msgstr ""
+
+#: admin/partials/course-checklist.php:64
+msgid "All Courses"
+msgstr ""
+
+#: admin/partials/course-checklist.php:66
+msgid "Categories"
+msgstr ""
+
+#: admin/partials/course-checklist.php:73
+msgid "Title Prefix"
+msgstr ""
+
+#: admin/partials/course-checklist.php:87
+msgid "Select All"
+msgstr ""
+
+#: admin/partials/course-checklist.php:89
+msgid "Show Selected"
+msgstr ""
+
+#. translators: %d: number of courses
+#: admin/partials/course-checklist.php:94
+#, php-format
+msgid "%d courses"
+msgstr ""
+
+#: admin/partials/course-checklist.php:104
+msgid "No courses found."
+msgstr ""
+
+#: admin/partials/course-checklist.php:124
+#: includes/helpers.php:1563
+msgid "(no title)"
+msgstr ""
+
+#: admin/partials/course-checklist.php:138
+msgid "selected"
+msgstr ""
+
+#: admin/partials/preview-modal.php:16
+msgid "Preview Changes"
+msgstr ""
+
+#: admin/partials/preview-modal.php:17
+msgid "Close preview"
+msgstr ""
+
+#: admin/partials/preview-modal.php:22
+msgid "Confirm & Apply"
+msgstr ""
+
+#: admin/partials/preview-modal.php:24
+msgid "Cancel"
+msgstr ""
+
+#: admin/partials/settings-fields.php:58
+msgid "Not available — see the note"
+msgstr ""
+
+#: admin/partials/settings-fields.php:58
+msgid "Include this setting in bulk update"
+msgstr ""
+
+#: admin/partials/tab-navigation.php:204
+msgid "LMS Gearbox tools"
+msgstr ""
+
+#: admin/partials/tab-navigation.php:218
+msgid "Bulk Settings editors"
+msgstr ""
+
+#: admin/settings/settings-ajax.php:77
+msgid "general settings"
+msgstr ""
+
+#: admin/settings/settings-ajax.php:120
+msgid "tool access permissions (role grants and revocations)"
+msgstr ""
+
+#. translators: %s: list of setting groups that were not saved
+#: admin/settings/settings-ajax.php:143
+#, php-format
+msgid "Not everything was saved. The database did not store: %s. Those settings are unchanged — in particular, tool access stays as it was until a save succeeds. Reload this page to review the settings actually in effect, then try again."
+msgstr ""
+
+#: admin/settings/settings-page.php:42
+msgid "General"
+msgstr ""
+
+#: admin/settings/settings-page.php:49
+msgid "Confirm Before Apply"
+msgstr ""
+
+#: admin/settings/settings-page.php:61
+msgid "Show a confirmation dialog before applying bulk settings."
+msgstr ""
+
+#: admin/settings/settings-page.php:78
+msgid "Keep an Activity Log"
+msgstr ""
+
+#: admin/settings/settings-page.php:90
+msgid "Record who changed which LearnDash course, lesson, topic, quiz or question, when, and which settings changed. Shown in LMS Gearbox → Activity Log. No IP address or browser is recorded."
+msgstr ""
+
+#: admin/settings/settings-page.php:97
+msgid "Keep Entries For (days)"
+msgstr ""
+
+#: admin/settings/settings-page.php:106
+msgid "Entries older than this many days are deleted automatically (1–365)."
+msgstr ""
+
+#: admin/settings/settings-page.php:116
+msgid "Data"
+msgstr ""
+
+#: admin/settings/settings-page.php:123
+msgid "Delete Data on Uninstall"
+msgstr ""
+
+#: admin/settings/settings-page.php:137
+msgid "When LMS Gearbox is deleted, also delete its data: the activity log, the records of bulk updates, its settings and its scheduled tasks. LearnDash content is never deleted. Data that LMS Gearbox add-ons leave behind is deleted too; each add-on describes its own data."
+msgstr ""
+
+#: admin/settings/settings-page.php:165
+msgid "Permissions"
+msgstr ""
+
+#: admin/settings/settings-page.php:169
+msgid "Choose which roles can access each tool. Administrator always has full access. Granted users still need the ability to edit posts, and each tool only acts on items they are allowed to edit. Settings and data purges remain administrator-only."
+msgstr ""
+
+#: admin/settings/settings-page.php:179
+#: admin/welcome-page.php:155
+msgid "Bulk Settings: Courses"
+msgstr ""
+
+#: admin/settings/settings-page.php:183
+msgid "No tools are available yet. Install an add-on (or use the free tools) and they will appear here for per-role access control."
+msgstr ""
+
+#: admin/settings/settings-page.php:188
+msgid "Tool"
+msgstr ""
+
+#. translators: 1: role name 2: tool name
+#: admin/settings/settings-page.php:202
+#, php-format
+msgid "Allow %1$s to use %2$s"
+msgstr ""
+
+#: admin/settings/settings-page.php:216
+msgid "Plugin Info"
+msgstr ""
+
+#: admin/settings/settings-page.php:221
+msgid "Version"
+msgstr ""
+
+#: admin/settings/settings-page.php:225
+msgid "Database Version"
+msgstr ""
+
+#: admin/settings/settings-page.php:229
+msgid "Action Scheduler"
+msgstr ""
+
+#: admin/settings/settings-page.php:232
+msgid "Available"
+msgstr ""
+
+#: admin/settings/settings-page.php:234
+msgid "Not Installed"
+msgstr ""
+
+#: admin/settings/settings-page.php:245
+msgid "Save Settings"
+msgstr ""
+
+#: admin/welcome-page.php:36
+msgid "Not recorded"
+msgstr ""
+
+#. translators: %s: version number
+#: admin/welcome-page.php:52
+#, php-format
+msgid "Core %s"
+msgstr ""
+
+#: admin/welcome-page.php:58
+msgid "Open bulk editor"
+msgstr ""
+
+#: admin/welcome-page.php:66
+msgid "Installation overview"
+msgstr ""
+
+#: admin/welcome-page.php:69
+msgid "Supported LMS"
+msgstr ""
+
+#. translators: %s: LearnDash version
+#: admin/welcome-page.php:72
+#, php-format
+msgid "LearnDash %s"
+msgstr ""
+
+#. translators: %s: LearnDash version
+#: admin/welcome-page.php:72
+#: admin/welcome-page.php:349
+msgid "LearnDash"
+msgstr ""
+
+#. translators: %s: LearnDash version
+#: admin/welcome-page.php:73
+msgid "Detected"
+msgstr ""
+
+#: admin/welcome-page.php:75
+msgid "LearnDash not detected"
+msgstr ""
+
+#: admin/welcome-page.php:80
+msgid "Add-ons running"
+msgstr ""
+
+#. translators: 1: running add-ons, 2: total add-ons
+#: admin/welcome-page.php:85
+#, php-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#. translators: %d: number of add-ons
+#: admin/welcome-page.php:92
+#, php-format
+msgid "%d active but not running"
+msgid_plural "%d active but not running"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of add-ons
+#: admin/welcome-page.php:96
+#, php-format
+msgid "%d installed, inactive"
+msgid_plural "%d installed, inactive"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of add-ons
+#: admin/welcome-page.php:100
+#, php-format
+msgid "%d not installed"
+msgid_plural "%d not installed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/welcome-page.php:112
+#: admin/welcome-page.php:352
+#: admin/welcome-page.php:353
+#: includes/helpers.php:1520
+msgid "On"
+msgstr ""
+
+#. translators: %d: number of days
+#: admin/welcome-page.php:117
+#, php-format
+msgid "Entries kept for %d day."
+msgid_plural "Entries kept for %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/welcome-page.php:121
+#: admin/welcome-page.php:352
+#: admin/welcome-page.php:353
+#: includes/helpers.php:1520
+msgid "Off"
+msgstr ""
+
+#: admin/welcome-page.php:122
+msgid "Turned off in Settings."
+msgstr ""
+
+#: admin/welcome-page.php:125
+msgid "Open Activity Log"
+msgstr ""
+
+#: admin/welcome-page.php:130
+#: admin/welcome-page.php:350
+msgid "Job processing"
+msgstr ""
+
+#: admin/welcome-page.php:133
+#: admin/welcome-page.php:293
+msgid "Background"
+msgstr ""
+
+#: admin/welcome-page.php:134
+msgid "Action Scheduler is available."
+msgstr ""
+
+#: admin/welcome-page.php:136
+#: admin/welcome-page.php:293
+msgid "Immediate"
+msgstr ""
+
+#: admin/welcome-page.php:137
+msgid "Action Scheduler not found: changes run while the page waits."
+msgstr ""
+
+#: admin/welcome-page.php:150
+msgid "Your tools"
+msgstr ""
+
+#: admin/welcome-page.php:156
+msgid "Apply course settings to many courses at once. Free, included with Core."
+msgstr ""
+
+#: admin/welcome-page.php:159
+#: admin/welcome-page.php:191
+msgid "Included"
+msgstr ""
+
+#: admin/welcome-page.php:165
+msgid "Courses editor"
+msgstr ""
+
+#: admin/welcome-page.php:172
+msgid "Course structure basics"
+msgstr ""
+
+#. translators: %s: add-on name
+#: admin/welcome-page.php:178
+#, php-format
+msgid "Read-only structure, orphan and search tools. %s adds the full versions."
+msgstr ""
+
+#: admin/welcome-page.php:199
+msgid "Active"
+msgstr ""
+
+#: admin/welcome-page.php:241
+msgid "Go to Plugins"
+msgstr ""
+
+#: admin/welcome-page.php:253
+msgid "Recent changes"
+msgstr ""
+
+#: admin/welcome-page.php:259
+msgid "Recent changes are unavailable: the change records could not be read."
+msgstr ""
+
+#: admin/welcome-page.php:261
+msgid "No bulk changes in the last 7 days."
+msgstr ""
+
+#: admin/welcome-page.php:267
+#: admin/welcome-page.php:290
+msgid "Started"
+msgstr ""
+
+#: admin/welcome-page.php:269
+#: admin/welcome-page.php:302
+msgid "Items"
+msgstr ""
+
+#: admin/welcome-page.php:270
+#: admin/welcome-page.php:303
+msgid "Updated"
+msgstr ""
+
+#: admin/welcome-page.php:272
+#: admin/welcome-page.php:305
+msgid "Waiting"
+msgstr ""
+
+#: admin/welcome-page.php:273
+#: admin/welcome-page.php:306
+msgid "Result"
+msgstr ""
+
+#: admin/welcome-page.php:279
+msgid "Finished"
+msgstr ""
+
+#: admin/welcome-page.php:280
+msgid "Finished with problems"
+msgstr ""
+
+#: admin/welcome-page.php:282
+msgid "Not finished"
+msgstr ""
+
+#: admin/welcome-page.php:283
+msgid "Record incomplete"
+msgstr ""
+
+#: admin/welcome-page.php:284
+msgid "No item records"
+msgstr ""
+
+#. translators: %s: short batch reference, as shown in History
+#: admin/welcome-page.php:297
+#, php-format
+msgid "Ref %s"
+msgstr ""
+
+#. translators: 1: items with a record, 2: items in the change
+#: admin/welcome-page.php:312
+#, php-format
+msgid "%1$s of %2$s items have a record."
+msgstr ""
+
+#: admin/welcome-page.php:324
+msgid "Bulk changes from the last 7 days. Failed includes canceled or unqueued items; items you cannot edit are skipped before a change starts."
+msgstr ""
+
+#: admin/welcome-page.php:345
+msgid "Site & system"
+msgstr ""
+
+#: admin/welcome-page.php:348
+#: includes/course-engine.php:457
+msgid "Free"
+msgstr ""
+
+#: admin/welcome-page.php:349
+msgid "Version not reported"
+msgstr ""
+
+#: admin/welcome-page.php:350
+msgid "Background (Action Scheduler)"
+msgstr ""
+
+#: admin/welcome-page.php:350
+msgid "Immediate (no Action Scheduler)"
+msgstr ""
+
+#: admin/welcome-page.php:351
+msgid "WordPress / PHP"
+msgstr ""
+
+#: admin/welcome-page.php:352
+msgid "Confirm before applying"
+msgstr ""
+
+#: admin/welcome-page.php:358
+msgid "Plugins"
+msgstr ""
+
+#: admin/welcome-page.php:361
+msgid "Account"
+msgstr ""
+
+#: database/class-db-batches.php:74
+msgid "Could not record the batch. Nothing was changed."
+msgstr ""
+
+#: database/class-db-batches.php:89
+msgid "Could not record the batch items. Nothing was changed."
+msgstr ""
+
+#: includes/activity-log.php:32
+#: includes/uninstall-cleanup.php:406
+msgid "Bulk update"
+msgstr ""
+
+#: includes/activity-log.php:33
+msgid "Bulk update canceled"
+msgstr ""
+
+#: includes/activity-log.php:34
+msgid "Restore"
+msgstr ""
+
+#: includes/activity-log.php:35
+msgid "Course edit"
+msgstr ""
+
+#: includes/activity-log.php:36
+msgid "Lesson edit"
+msgstr ""
+
+#: includes/activity-log.php:37
+msgid "Topic edit"
+msgstr ""
+
+#: includes/activity-log.php:38
+msgid "Quiz edit"
+msgstr ""
+
+#: includes/activity-log.php:39
+msgid "Question edit"
+msgstr ""
+
+#: includes/activity-log.php:40
+msgid "Quiz settings repair"
+msgstr ""
+
+#: includes/activity-log.php:41
+msgid "Inspector scan"
+msgstr ""
+
+#: includes/activity-log.php:42
+msgid "Scheduled Inspector scan"
+msgstr ""
+
+#: includes/activity-log.php:43
+msgid "Orphan scan"
+msgstr ""
+
+#: includes/activity-log.php:44
+msgid "Orphan cleanup"
+msgstr ""
+
+#: includes/activity-log.php:45
+msgid "Orphans restored from Trash"
+msgstr ""
+
+#: includes/activity-log.php:46
+#: includes/uninstall-cleanup.php:418
+msgid "Search & Replace"
+msgstr ""
+
+#: includes/activity-log.php:47
+msgid "Search & Replace undone"
+msgstr ""
+
+#: includes/activity-log.php:155
+msgid "The activity log could not be loaded."
+msgstr ""
+
+#: includes/activity-log.php:156
+msgid "Try again"
+msgstr ""
+
+#: includes/activity-log.php:272
+msgid "All activity logs cleared."
+msgstr ""
+
+#: includes/class-activator.php:27
+msgid "LMS Gearbox requires LearnDash LMS to be installed and active."
+msgstr ""
+
+#: includes/class-activator.php:28
+msgid "Plugin Activation Error"
+msgstr ""
+
+#. translators: 1: updated count 2: total count 3: post type 4: batch ID
+#: includes/class-audit-trail.php:106
+#, php-format
+msgid "Bulk update: %1$d of %2$d LearnDash %3$s item updated, the rest left unchanged (Batch: %4$s)"
+msgid_plural "Bulk update: %1$d of %2$d LearnDash %3$s items updated, the rest left unchanged (Batch: %4$s)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: count 2: post type 3: batch ID
+#: includes/class-audit-trail.php:115
+#, php-format
+msgid "Bulk updated %1$d LearnDash %2$s item (Batch: %3$s)"
+msgid_plural "Bulk updated %1$d LearnDash %2$s items (Batch: %3$s)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: count 2: post type
+#: includes/class-audit-trail.php:142
+#, php-format
+msgid "%1$d %2$s item"
+msgid_plural "%1$d %2$s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-background-processor.php:80
+msgid "Nothing to process."
+msgstr ""
+
+#: includes/class-background-processor.php:117
+msgid "Could not be queued."
+msgstr ""
+
+#: includes/class-background-processor.php:240
+msgid "An unexpected error stopped this item before it finished. Check the item before running it again. The technical detail is in the site's PHP error log when debug logging is on."
+msgstr ""
+
+#: includes/class-background-processor.php:282
+#: includes/helpers.php:2471
+msgid "Unsupported item type."
+msgstr ""
+
+#: includes/class-background-processor.php:291
+msgid "This item no longer exists (it was deleted after the change was queued); nothing was written."
+msgstr ""
+
+#: includes/class-background-processor.php:294
+msgid "This item is in the Trash, so it was left unchanged. Restore it first to change its settings."
+msgstr ""
+
+#: includes/class-background-processor.php:302
+msgid "The user who started this change may no longer edit this item; it was left unchanged."
+msgstr ""
+
+#: includes/class-background-processor.php:321
+msgid "Another LMS Gearbox operation kept this item busy; it was left unchanged. Run the batch again for this item."
+msgstr ""
+
+#: includes/class-background-processor.php:354
+msgid "Lost the item lock before writing; item left unchanged."
+msgstr ""
+
+#: includes/class-background-processor.php:382
+msgid "No active LMS Gearbox add-on can apply settings to this item type."
+msgstr ""
+
+#: includes/class-background-processor.php:384
+msgid "The settings could not be applied."
+msgstr ""
+
+#. translators: %s: why the change record could not be completed
+#: includes/class-background-processor.php:409
+#, php-format
+msgid "Updated, but its History record is incomplete: %s"
+msgstr ""
+
+#: includes/class-background-processor.php:417
+msgid "An unexpected error stopped this item before it finished."
+msgstr ""
+
+#: includes/class-background-processor.php:577
+msgid "Interrupted before completion — check this item before retrying."
+msgstr ""
+
+#. translators: %s: Action Scheduler status
+#: includes/class-background-processor.php:595
+#, php-format
+msgid "Background task ended without finishing (%s) — check this item before retrying."
+msgstr ""
+
+#: includes/class-background-processor.php:599
+msgid "Outcome unknown — check this item before retrying."
+msgstr ""
+
+#. translators: %d: number of items
+#: includes/class-background-processor.php:628
+#, php-format
+msgid "%d queued item(s) canceled"
+msgstr ""
+
+#: includes/class-deactivator.php:81
+msgid "LMS Gearbox was deactivated before the item ran."
+msgstr ""
+
+#: includes/class-lms-gearbox.php:155
+msgid "Once Weekly"
+msgstr ""
+
+#: includes/compat.php:27
+#: includes/gating.php:75
+msgid "LMS Gearbox – Curriculum Controls"
+msgstr ""
+
+#: includes/compat.php:28
+#: includes/gating.php:76
+msgid "LMS Gearbox – Curriculum Inspector"
+msgstr ""
+
+#: includes/compat.php:29
+#: includes/gating.php:77
+msgid "LMS Gearbox – Activity & Recovery"
+msgstr ""
+
+#. translators: %s: add-on names and versions
+#: includes/compat.php:104
+#, php-format
+msgid "Please update: %s. This version of LMS Gearbox needs add-on version 1.1.0 or newer for their settings, license screen and undo history to work fully."
+msgstr ""
+
+#: includes/compat.php:109
+msgid "The Licenses page returns after the update."
+msgstr ""
+
+#: includes/compat.php:112
+msgid "History and Restore are paused until LMS Gearbox – Activity & Recovery is updated to 1.1.0 or newer. Its saved history is kept and will be available again after the update."
+msgstr ""
+
+#: includes/compat.php:115
+msgid "Update the add-ons on the Plugins screen"
+msgstr ""
+
+#: includes/course-engine.php:72
+msgid "LearnDash allows one enrollment requirement per course: Prerequisites or Points-based Access, not both. Turn on only one of them. Nothing was changed."
+msgstr ""
+
+#: includes/course-engine.php:124
+#: includes/course-engine.php:314
+msgid "Points-based Access"
+msgstr ""
+
+#: includes/course-engine.php:124
+#: includes/course-engine.php:314
+msgid "Prerequisites"
+msgstr ""
+
+#. translators: %d: number
+#. translators: %d: number of further items
+#: includes/course-engine.php:133
+#: includes/helpers.php:782
+#: includes/helpers.php:1176
+#: includes/helpers.php:1370
+#, php-format
+msgid "(+%d more)"
+msgstr ""
+
+#. translators: 1: number of courses, 2: course list, 3: requirement name
+#: includes/course-engine.php:136
+#, php-format
+msgid "%1$d course uses %3$s in LearnDash: %2$s."
+msgid_plural "%1$d courses use %3$s in LearnDash: %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/course-engine.php:145
+msgid "LearnDash allows one enrollment requirement per course, so turning the other one on would switch this one off. To do that, include this one set to Off in the same change. Nothing was changed."
+msgstr ""
+
+#: includes/course-engine.php:256
+msgid "Item is not a LearnDash course."
+msgstr ""
+
+#. translators: %s: price setting label
+#: includes/course-engine.php:279
+#, php-format
+msgid "Left unchanged: %s applies only to courses with that price type, and this course now uses another one in LearnDash (changed after this batch was queued)."
+msgstr ""
+
+#. translators: %s: requirement name
+#: includes/course-engine.php:313
+#, php-format
+msgid "Left unchanged: this course now uses %s in LearnDash (changed after this batch was queued), and LearnDash allows one enrollment requirement per course. Include it set to Off in the same change, then apply again."
+msgstr ""
+
+#: includes/course-engine.php:448
+msgid "Enrollment Settings"
+msgstr ""
+
+#: includes/course-engine.php:452
+msgid "Course Price Type"
+msgstr ""
+
+#: includes/course-engine.php:458
+msgid "Buy Now"
+msgstr ""
+
+#: includes/course-engine.php:459
+msgid "Recurring"
+msgstr ""
+
+#: includes/course-engine.php:460
+msgid "Closed"
+msgstr ""
+
+#: includes/course-engine.php:464
+msgid "Buy Now Price"
+msgstr ""
+
+#: includes/course-engine.php:470
+msgid "Buy Now Enrollment URL"
+msgstr ""
+
+#: includes/course-engine.php:477
+msgid "Subscription Price"
+msgstr ""
+
+#: includes/course-engine.php:483
+msgid "Billing Cycle"
+msgstr ""
+
+#: includes/course-engine.php:487
+msgid "Select…"
+msgstr ""
+
+#: includes/course-engine.php:488
+msgid "Day(s)"
+msgstr ""
+
+#: includes/course-engine.php:489
+msgid "Week(s)"
+msgstr ""
+
+#: includes/course-engine.php:490
+msgid "Month(s)"
+msgstr ""
+
+#: includes/course-engine.php:491
+msgid "Year(s)"
+msgstr ""
+
+#: includes/course-engine.php:496
+msgid "Billing Recurring Times"
+msgstr ""
+
+#: includes/course-engine.php:500
+msgid "0 = unlimited."
+msgstr ""
+
+#: includes/course-engine.php:504
+msgid "Subscription Enrollment URL"
+msgstr ""
+
+#: includes/course-engine.php:511
+msgid "Trial Price"
+msgstr ""
+
+#: includes/course-engine.php:519
+msgid "Closed — Display Price"
+msgstr ""
+
+#: includes/course-engine.php:525
+msgid "Closed — Custom Button URL"
+msgstr ""
+
+#: includes/course-engine.php:536
+msgid "Display & Content Options"
+msgstr ""
+
+#: includes/course-engine.php:540
+msgid "Enable Course Materials"
+msgstr ""
+
+#: includes/course-engine.php:544
+msgid "Course Materials"
+msgstr ""
+
+#: includes/course-engine.php:550
+msgid "Content Table Visibility"
+msgstr ""
+
+#: includes/course-engine.php:554
+msgid "Always visible"
+msgstr ""
+
+#: includes/course-engine.php:555
+msgid "Enrollees only"
+msgstr ""
+
+#: includes/course-engine.php:559
+msgid "Enable Custom Pagination"
+msgstr ""
+
+#: includes/course-engine.php:563
+msgid "Lessons Per Page"
+msgstr ""
+
+#: includes/course-engine.php:570
+msgid "Topics Per Page"
+msgstr ""
+
+#: includes/course-engine.php:577
+msgid "Enable Custom Lesson Ordering"
+msgstr ""
+
+#: includes/course-engine.php:581
+msgid "Lesson Order By"
+msgstr ""
+
+#: includes/course-engine.php:585
+#: includes/course-engine.php:597
+msgid "Default"
+msgstr ""
+
+#: includes/course-engine.php:587
+#: includes/uninstall-cleanup.php:369
+#: includes/uninstall-cleanup.php:385
+#: includes/uninstall-cleanup.php:405
+#: includes/uninstall-cleanup.php:417
+#: includes/uninstall-cleanup.php:431
+msgid "Date"
+msgstr ""
+
+#: includes/course-engine.php:588
+msgid "Menu Order"
+msgstr ""
+
+#: includes/course-engine.php:593
+msgid "Lesson Order Direction"
+msgstr ""
+
+#: includes/course-engine.php:598
+msgid "Ascending"
+msgstr ""
+
+#: includes/course-engine.php:599
+msgid "Descending"
+msgstr ""
+
+#: includes/course-engine.php:608
+msgid "Completion Awards"
+msgstr ""
+
+#: includes/course-engine.php:612
+msgid "Points Awarded on Completion"
+msgstr ""
+
+#: includes/course-engine.php:631
+msgid "LearnDash's Course Builder is on, so each course's lessons follow the order set in its Builder. LearnDash hides this setting on the course screen; to use it, turn the Course Builder off in LearnDash's settings."
+msgstr ""
+
+#: includes/free-tools.php:345
+msgid "No Image"
+msgstr ""
+
+#: includes/free-tools.php:356
+msgid "Empty"
+msgstr ""
+
+#: includes/free-tools.php:362
+msgid "No Content"
+msgstr ""
+
+#: includes/free-tools.php:368
+msgid "No Certificate"
+msgstr ""
+
+#: includes/freemius.php:362
+msgid "The link you followed has expired."
+msgstr ""
+
+#: includes/gating.php:79
+msgid "LMS Gearbox add-on"
+msgstr ""
+
+#: includes/gating.php:147
+msgid "Bulk-edit Lessons, Topics and Quizzes across many courses at once"
+msgstr ""
+
+#: includes/gating.php:148
+msgid "Quiz settings kept in step with LearnDash's quiz engine, with a consistency check"
+msgstr ""
+
+#: includes/gating.php:149
+msgid "Reusable setting templates"
+msgstr ""
+
+#: includes/gating.php:151
+msgid "Email notifications when a bulk update finishes or fails"
+msgstr ""
+
+#: includes/gating.php:155
+msgid "Curriculum Inspector: flags empty, unpublished, misconfigured or duplicate content, with exports"
+msgstr ""
+
+#: includes/gating.php:156
+msgid "Orphan Detector: find and clean up LearnDash content no course uses"
+msgstr ""
+
+#: includes/gating.php:157
+msgid "Curriculum Search & Replace with preview and undo"
+msgstr ""
+
+#: includes/gating.php:160
+msgid "Audit Rules (what the Inspector flags)"
+msgstr ""
+
+#: includes/gating.php:161
+msgid "Scheduled weekly orphan scan and audit scan, with email summaries"
+msgstr ""
+
+#: includes/gating.php:166
+msgid "Batch History: View Diff, Compare and one-click Restore of any bulk change"
+msgstr ""
+
+#: includes/gating.php:167
+msgid "Activity Log extras: CSV export, and the IP address and browser of each change"
+msgstr ""
+
+#: includes/gating.php:169
+msgid "History & Undo: record bulk changes so they can be undone"
+msgstr ""
+
+#. translators: %s: field label
+#: includes/helpers.php:324
+#, php-format
+msgid "%s has an unsupported value."
+msgstr ""
+
+#. translators: 1: field label, 2: reason
+#: includes/helpers.php:333
+#, php-format
+msgid "%1$s is not available: %2$s"
+msgstr ""
+
+#. translators: %s: field label
+#: includes/helpers.php:348
+#, php-format
+msgid "%s must be a number."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/helpers.php:348
+#, php-format
+msgid "%s must be a whole number."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/helpers.php:356
+#, php-format
+msgid "%s is outside the range that can be stored."
+msgstr ""
+
+#. translators: 1: field label, 2: minimum
+#: includes/helpers.php:368
+#: includes/helpers.php:378
+#, php-format
+msgid "%1$s must be at least %2$s."
+msgstr ""
+
+#. translators: 1: field label, 2: maximum
+#: includes/helpers.php:372
+#: includes/helpers.php:383
+#, php-format
+msgid "%1$s must be at most %2$s."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/helpers.php:393
+#, php-format
+msgid "%s has a value that is not one of its choices."
+msgstr ""
+
+#. translators: 1: field label, 2: largest upload size on this server, e.g. "64 MB"
+#: includes/helpers.php:444
+#, php-format
+msgid "%1$s must be a size such as 5M or 500K, no larger than this server accepts (%2$s), or empty."
+msgstr ""
+
+#. translators: 1: field label, 2: comma-separated file types that were refused
+#: includes/helpers.php:473
+#, php-format
+msgid "%1$s cannot include these file types: %2$s. Use plain file extensions such as pdf, docx."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/helpers.php:491
+#, php-format
+msgid "%s must be a real date written as YYYY-MM-DD (for example 2027-01-15), or empty."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/helpers.php:510
+#, php-format
+msgid "%s: only users who may post unfiltered HTML can enter embed code. Enter the video's web address instead."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/helpers.php:524
+#, php-format
+msgid "%s must be a plain web address: no spaces, quotes, angle or square brackets, or HTML entities such as &quot;."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/helpers.php:530
+#, php-format
+msgid "%s must be a web address starting with https:// or http:// (or a path on this site starting with /), or empty."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/helpers.php:544
+#, php-format
+msgid "%s must be a time from 00:00:01 to 23:59:59 (HH:MM:SS)."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/helpers.php:549
+#, php-format
+msgid "%s must be longer than 00:00:00. To remove the timer, turn the timer off."
+msgstr ""
+
+#. translators: %s: list of setting labels
+#: includes/helpers.php:574
+#, php-format
+msgid "Only one of these can be on: %s."
+msgstr ""
+
+#. translators: %s: stored value
+#: includes/helpers.php:688
+#, php-format
+msgid "%s (stored as text)"
+msgstr ""
+
+#: includes/helpers.php:726
+#: includes/helpers.php:1227
+msgid "Enable"
+msgstr ""
+
+#. translators: %d: number of further items
+#: includes/helpers.php:774
+#: includes/helpers.php:1336
+#: includes/helpers.php:1371
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of further items
+#: includes/helpers.php:774
+#: includes/helpers.php:1336
+#: includes/helpers.php:1371
+msgid "lesson"
+msgid_plural "lessons"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: setting label, 2: number of items, 3: item names
+#: includes/helpers.php:784
+#, php-format
+msgid "%1$s is on for %2$d: %3$s"
+msgid_plural "%1$s is on for %2$d: %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: setting turned on, 2: items with a conflict, 3: selected items, 4: item noun, 5: conflict details, 6: settings to include as Off
+#: includes/helpers.php:792
+#, php-format
+msgid "Turning on %1$s would leave another of Video Progression, Assignment Uploads and Forced Timer on for %2$d of the %3$d selected %4$s (LearnDash keeps only one on). %5$s. To switch, also include %6$s set to Off, or leave those items out. Nothing was changed."
+msgstr ""
+
+#: includes/helpers.php:1016
+msgid "a list of prerequisite quizzes (set in LearnDash)"
+msgstr ""
+
+#: includes/helpers.php:1019
+msgid "a list of prerequisite courses (set in LearnDash)"
+msgstr ""
+
+#: includes/helpers.php:1022
+msgid "custom form fields (added in LearnDash)"
+msgstr ""
+
+#. translators: 1: setting label, 2: choice
+#: includes/helpers.php:1121
+#, php-format
+msgid "%1$s set to %2$s"
+msgstr ""
+
+#. translators: %s: setting label
+#: includes/helpers.php:1125
+#, php-format
+msgid "%s set to \"At end of quiz\""
+msgstr ""
+
+#. translators: %s: setting label
+#: includes/helpers.php:1133
+#, php-format
+msgid "%s turned on"
+msgstr ""
+
+#. translators: 1: setting label, 2: the setting it depends on
+#: includes/helpers.php:1137
+#, php-format
+msgid "%1$s only applies with %2$s (LearnDash hides it otherwise and clears it on its next save)"
+msgstr ""
+
+#. translators: 1: setting label, 2: the setting it depends on
+#. translators: 1: number setting label, 2: its on/off setting
+#. translators: 1: value setting label, 2: its on/off setting
+#. translators: 1: setting label, 2: companion settings ("A" and "B" / "A" or "B")
+#: includes/helpers.php:1137
+#: includes/helpers.php:1144
+#: includes/helpers.php:1147
+#: includes/helpers.php:1157
+msgid " and "
+msgstr ""
+
+#. translators: 1: number setting label, 2: its on/off setting
+#: includes/helpers.php:1144
+#, php-format
+msgid "%1$s must be above 0 while %2$s is on (LearnDash turns the setting off without it)"
+msgstr ""
+
+#. translators: 1: value setting label, 2: its on/off setting
+#: includes/helpers.php:1147
+#, php-format
+msgid "%1$s can only be set together with %2$s turned on (LearnDash would otherwise turn it on by itself, or ignore the value)"
+msgstr ""
+
+#. translators: %s: setting label
+#: includes/helpers.php:1153
+#, php-format
+msgid "%s turned off"
+msgstr ""
+
+#. translators: 1: setting label, 2: companion settings ("A" and "B" / "A" or "B")
+#: includes/helpers.php:1157
+#, php-format
+msgid "%1$s can only be on together with %2$s"
+msgstr ""
+
+#. translators: 1: setting label, 2: companion settings ("A" and "B" / "A" or "B")
+#. translators: 1: setting label, 2: companion settings
+#: includes/helpers.php:1157
+#: includes/helpers.php:1160
+msgid " or "
+msgstr ""
+
+#. translators: 1: setting label, 2: companion settings
+#: includes/helpers.php:1160
+#, php-format
+msgid "LearnDash shows %1$s as on while %2$s is set"
+msgstr ""
+
+#. translators: 1: rule, 2: number of items, 3: item names
+#: includes/helpers.php:1178
+#, php-format
+msgid "%1$s — %2$d of the selected items: %3$s"
+msgstr ""
+
+#: includes/helpers.php:1180
+msgid "LearnDash keeps these settings together, so on its own the change would not show in LearnDash and its next save would undo it. Include the named setting with a value, set it in LearnDash first, or leave those items out. Nothing was changed."
+msgstr ""
+
+#: includes/helpers.php:1183
+msgid "The prerequisite quizzes are chosen on each quiz’s own LearnDash settings screen."
+msgstr ""
+
+#: includes/helpers.php:1187
+msgid "The prerequisite courses are chosen on each course’s own LearnDash settings screen."
+msgstr ""
+
+#. translators: 1: settings now on in LearnDash, 2: setting the batch turns on
+#: includes/helpers.php:1236
+#, php-format
+msgid "Left unchanged: %1$s is now on for this item in LearnDash (changed after this batch was queued), so turning on %2$s would leave two on — LearnDash keeps only one. Turn %1$s off, or include it set to Off, then apply again."
+msgstr ""
+
+#: includes/helpers.php:1337
+msgid "Visible After (days)"
+msgstr ""
+
+#: includes/helpers.php:1338
+msgid "Visible After Specific Date"
+msgstr ""
+
+#. translators: 1: "Visible After (days)", 2: "Visible After Specific Date"
+#: includes/helpers.php:1342
+#, php-format
+msgid "“%1$s” and “%2$s” are both set in this request. LearnDash releases by the days and ignores the date. Set “%1$s” to 0 to release on the date, or leave the date out. Nothing was changed."
+msgstr ""
+
+#. translators: 1: item title, 2: item ID, 3: number of days
+#: includes/helpers.php:1368
+#, php-format
+msgid "%1$s (ID %2$d, %3$d day after enrollment)"
+msgid_plural "%1$s (ID %2$d, %3$d days after enrollment)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: "Visible After Specific Date", 2: number of items, 3: "topic(s)"/"lesson(s)", 4: item list, 5: "Visible After (days)"
+#: includes/helpers.php:1374
+#, php-format
+msgid "“%1$s” would not take effect for %2$d %3$s: %4$s. LearnDash releases these by their enrollment delay and ignores a specific date while a delay is set. To release them on the date, also include “%5$s” set to 0 (this removes the delay), or leave those items out. Nothing was changed."
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/helpers.php:1408
+#, php-format
+msgid "Left unchanged: this item now has an enrollment delay of %d day in LearnDash (set after this batch was queued), so the specific date would be ignored. Include “Visible After (days)” set to 0 together with the date, then apply again."
+msgid_plural "Left unchanged: this item now has an enrollment delay of %d days in LearnDash (set after this batch was queued), so the specific date would be ignored. Include “Visible After (days)” set to 0 together with the date, then apply again."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: LearnDash's default price type, e.g. Free
+#: includes/helpers.php:1511
+#, php-format
+msgid "Not saved yet (LearnDash shows %s)"
+msgstr ""
+
+#. translators: %s: list of problems
+#: includes/helpers.php:1645
+#, php-format
+msgid "Nothing was changed. Please correct: %s"
+msgstr ""
+
+#. translators: %s: setting name
+#: includes/helpers.php:1873
+#, php-format
+msgid "Setting \"%s\" did not save."
+msgstr ""
+
+#. translators: 1: setting name 2: LearnDash meta key
+#: includes/helpers.php:1965
+#, php-format
+msgid "LearnDash side setting for \"%1$s\" (%2$s) did not save."
+msgstr ""
+
+#. translators: %d: number of items skipped
+#: includes/helpers.php:2529
+#, php-format
+msgid "%d item was skipped because you cannot edit it."
+msgid_plural "%d items were skipped because you cannot edit them."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items
+#: includes/helpers.php:2536
+#, php-format
+msgid "Queued %d item for background processing."
+msgid_plural "Queued %d items for background processing."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items
+#: includes/helpers.php:2541
+#, php-format
+msgid "%d item could not be queued."
+msgid_plural "%d items could not be queued."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: items updated 2: items total
+#: includes/helpers.php:2555
+#, php-format
+msgid "Updated %1$d of %2$d item."
+msgid_plural "Updated %1$d of %2$d items."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items
+#: includes/helpers.php:2562
+#, php-format
+msgid "%d item failed — see History for details."
+msgid_plural "%d items failed — see History for details."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items
+#: includes/helpers.php:2564
+#, php-format
+msgid "%d item failed:"
+msgid_plural "%d items failed:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items
+#: includes/helpers.php:2570
+#, php-format
+msgid "%d updated item has an incomplete History record:"
+msgid_plural "%d updated items have an incomplete History record:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/helpers.php:2690
+msgid "Left unchanged: another user had it open in the editor, and their next Update would have put the old values back. Run it again for this item when they are done."
+msgstr ""
+
+#. translators: %s: user display name
+#: includes/helpers.php:2694
+#, php-format
+msgid "Left unchanged: %s has it open in the editor right now, and their next Update would put the old values back. Run it again for this item when they are done."
+msgstr ""
+
+#. translators: %s: user display name
+#: includes/helpers.php:2694
+msgid "another user"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:229
+#: includes/uninstall-cleanup.php:240
+msgid "LMS Gearbox activity records"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:233
+#: includes/uninstall-cleanup.php:244
+#: includes/uninstall-cleanup.php:283
+msgid "LMS Gearbox setting templates"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:286
+msgid "Template"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:287
+msgid "Saved by"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:299
+msgid "LMS Gearbox saved searches"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:302
+msgid "Name"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:366
+msgid "LMS Gearbox activity log"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:370
+msgid "Action"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:371
+msgid "Item"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:372
+#: includes/uninstall-cleanup.php:387
+#: includes/uninstall-cleanup.php:407
+msgid "IP address"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:373
+msgid "Browser"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:382
+msgid "LMS Gearbox change history"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:386
+msgid "Change"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:402
+msgid "LMS Gearbox bulk updates"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:414
+msgid "LMS Gearbox Search & Replace"
+msgstr ""
+
+#: includes/uninstall-cleanup.php:429
+msgid "LMS Gearbox quiz settings repairs"
+msgstr ""
+
+#: lms-gearbox.php:76
+msgid "needs LearnDash LMS to be installed and active. LMS Gearbox tools are turned off until LearnDash is active."
+msgstr ""
